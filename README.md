@@ -47,6 +47,8 @@ Na página da [versão mais recente](https://github.com/joao-eder/Novix-releases
 xattr -cr /Applications/Novix.app
 ```
 
+Esses avisos aparecem porque o Novix ainda não tem certificado de desenvolvedor da Microsoft e da Apple. O app não muda nada no sistema além da própria pasta.
+
 **Linux** (Ubuntu, Debian e derivados): abra o `.deb` pelo gerenciador de arquivos ou, na pasta do arquivo, rode no terminal:
 
 ```
@@ -58,8 +60,6 @@ Se você usava a versão Flatpak (até a 1.5.7), instale o `.deb` e abra o Novix
 ```
 flatpak uninstall --delete-data com.chathub.app
 ```
-
-Esses avisos aparecem porque o Novix ainda não tem certificado de desenvolvedor da Microsoft e da Apple. O app não muda nada no sistema além da própria pasta.
 
 ## Atualizações
 

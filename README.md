@@ -35,7 +35,7 @@ Na página da [versão mais recente](https://github.com/joao-eder/Novix-releases
 | Windows 10 e 11 (64 bits) | `Novix-<versão>-windows-x64.msi` |
 | macOS 12 ou mais novo, Apple Silicon (M1, M2, M3…) | `Novix-<versão>-mac-arm64.dmg` |
 | macOS 12 ou mais novo, Intel | `Novix-<versão>-mac-x64.dmg` |
-| Linux (Flatpak) | `Novix-<versão>-linux-x86_64.flatpak` |
+| Linux, Ubuntu/Debian e derivados (64 bits) | `Novix-<versão>-linux-amd64.deb` |
 
 ### Instalação
 
@@ -47,10 +47,16 @@ Na página da [versão mais recente](https://github.com/joao-eder/Novix-releases
 xattr -cr /Applications/Novix.app
 ```
 
-**Linux**: com o Flatpak instalado, rode:
+**Linux** (Ubuntu, Debian e derivados): abra o `.deb` pelo gerenciador de arquivos ou, na pasta do arquivo, rode no terminal:
 
 ```
-flatpak install --user Novix-<versão>-linux-x86_64.flatpak
+sudo apt-get install -y ./Novix-<versão>-linux-amd64.deb
+```
+
+Se você usava a versão Flatpak (até a 1.5.7), instale o `.deb` e abra o Novix: na primeira abertura ele adota seus apps e logins do Flatpak. Confira que está tudo lá e só então remova o antigo:
+
+```
+flatpak uninstall --delete-data com.chathub.app
 ```
 
 Esses avisos aparecem porque o Novix ainda não tem certificado de desenvolvedor da Microsoft e da Apple. O app não muda nada no sistema além da própria pasta.
@@ -59,8 +65,7 @@ Esses avisos aparecem porque o Novix ainda não tem certificado de desenvolvedor
 
 O Novix procura versões novas ao abrir e a cada 6 horas. Quando há uma, aparece um botão na barra lateral, acima da engrenagem. Também dá para procurar na hora em **Configurações > Geral > Atualizações**.
 
-- **Windows e macOS**: o próprio app baixa, instala e abre de novo.
-- **Linux**: o botão abre esta página para baixar o arquivo novo.
+- **Windows, macOS e Linux**: o próprio app baixa, instala e abre de novo. No Linux (Ubuntu/Debian) ele pede a senha do sistema na hora de instalar; em outras distribuições, o botão abre esta página.
 
 Seus apps, logins e configurações ficam guardados no seu usuário e continuam lá depois de atualizar.
 

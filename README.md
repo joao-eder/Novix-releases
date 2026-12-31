@@ -33,9 +33,13 @@ Na página da [versão mais recente](https://github.com/joao-eder/Novix-releases
 | Sistema | Arquivo |
 | --- | --- |
 | Windows 10 e 11 (64 bits) | `Novix-<versão>-windows-x64.msi` |
-| macOS 12 ou mais novo, Apple Silicon (M1, M2, M3…) | `Novix-<versão>-mac-arm64.dmg` |
-| macOS 12 ou mais novo, Intel | `Novix-<versão>-mac-x64.dmg` |
-| Linux, Ubuntu/Debian e derivados (64 bits) | `Novix-<versão>-linux-amd64.deb` |
+| macOS 12 ou mais novo, Apple Silicon (M1, M2, M3…) | `Novix-<versão>-mac-arm64.dmg` (até a 1.7.x) |
+| macOS 12 ou mais novo, Intel | `Novix-<versão>-mac-x64.dmg` (até a 1.7.x) |
+| Linux, Ubuntu/Debian e derivados (64 bits) | `Novix-<versão>-linux-amd64.deb` (até a 1.7.x) |
+
+> A partir da **1.8.0** o Novix é escrito em Rust (o mesmo app, mais leve) e compilado primeiro para
+> o Windows, por isso a versão nova traz só o `.msi`. Quem usa macOS ou Linux continua nas 1.7.x;
+> no Windows o próprio app atualiza sozinho.
 
 ### Instalação
 
@@ -65,7 +69,7 @@ flatpak uninstall --delete-data com.chathub.app
 
 O Novix procura versões novas ao abrir e a cada 6 horas. Quando há uma, aparece um botão na barra lateral, acima da engrenagem. Também dá para procurar na hora em **Configurações > Geral > Atualizações**.
 
-- **Windows, macOS e Linux**: o próprio app baixa, instala e abre de novo. No Linux (Ubuntu/Debian) ele pede a senha do sistema na hora de instalar; em outras distribuições, o botão abre esta página.
+- **Windows**: o próprio app baixa, instala e abre de novo (1.8.0 ou mais). Nas versões 1.7.x o botão também atualiza sozinho no macOS e no Linux (Ubuntu/Debian, pede a senha do sistema).
 
 Seus apps, logins e configurações ficam guardados no seu usuário e continuam lá depois de atualizar.
 
